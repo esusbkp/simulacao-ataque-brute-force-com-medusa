@@ -1,0 +1,26 @@
+# Logs grandes (podem conter dados sensíveis)
+resultados/*.log
+!resultados/.gitkeep
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Senhas e credenciais (NUNCA subir)
+*.key
+*.pem
+creds.txt
+senhas_reais.txt
+
+# Binários compilados
+*.o
+*.out
