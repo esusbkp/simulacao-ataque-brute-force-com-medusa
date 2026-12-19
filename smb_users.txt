@@ -1,0 +1,17 @@
+msfadmin
+user
+postgres
+sys
+klog
+mysql
+tomcat
+service
+guest
+admin
+root
+backup
+operator
+daemon
+bin
+www-data
+nobody
