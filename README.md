@@ -242,7 +242,7 @@ medusa -h 192.168.56.101 \
 
 Durante o teste, observei que o Medusa apresenta **limitações para formulários web com proteção CSRF ativa**. Em cenários reais, ferramentas como **Hydra**, **Burp Suite Intruder** ou **OWASP ZAP** são mais adequadas, pois lidam melhor com tokens dinâmicos e sessões.
 
-> 🎓 **Lição aprendida:** escolher a ferramenta certa para cada contexto é tão importante quanto saber usá-la. Esta reflexão demonstra maturidade técnica e está alinhada aos objetivos do desafio.
+> 🎓 **Lição aprendida:** escolher a ferramenta certa para cada contexto é tão importante quanto saber usá-la.
 
 ### Validação
 
