@@ -434,8 +434,8 @@ Durante a execução deste desafio, algumas lições se destacaram:
 
 **Projeto desenvolvido como parte do Desafio de Projeto da DIO.**
 
-- 🎓 Formação: [Milton Silva/ [Perfil DIO](https://web.dio.me/users/esus_pec_bkp?tab=achievements)]
-- 🐙 GitHub: [[GitHub](https://github.com/esusbkp)]
+- 🎓 Formação: Milton Silva/ [Perfil DIO](https://web.dio.me/users/esus_pec_bkp?tab=achievements)
+- 🐙 GitHub: [esusbkp](https://github.com/esusbkp)
 - 📅 Data: Dezembro de 2026
 
 ---
